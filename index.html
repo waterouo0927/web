@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10120f">
+  <title>潛龍諜影｜戰略潛入行動檔案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <audio id="site-bgm" src="audio/snake-eater.mp3" loop preload="auto" autoplay></audio>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="播放背景音樂" aria-pressed="false">
+    <span class="music-icon">♪</span>
+    <span class="music-label">MUSIC OFF</span>
+  </button>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="回到首頁">
+      <span class="brand-mark" aria-hidden="true">MG</span>
+      <span class="brand-copy">
+        <strong>TACTICAL ARCHIVE</strong>
+        <small>OPERATION 005</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主要導覽">
+      <a href="#lineup">作品</a>
+      <a href="#briefing">簡報</a>
+      <a href="#news">傳奇開端</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow"><span>01</span> 戰術潛入／官方系列簡報</p>
+        <h1 id="hero-title" class="hero-logo">
+          <span class="logo-tagline">TACTICAL ESPIONAGE ACTION</span>
+          <span class="logo-main">METAL GEAR</span>
+          <span class="logo-solid">SOLID</span>
+        </h1>
+        <p class="hero-lede">Find something to believe in, and find it for yourself. When you do, pass it on to the future.</p>
+        <a class="action-link" href="#lineup">
+          <span>瀏覽作品選集</span>
+          <b aria-hidden="true">↘</b>
+        </a>
+      </div>
+
+      <div class="mission-status">
+        <span>STATUS</span>
+        <strong>STEALTH ACTIVE</strong>
+        <span class="status-dot"></span>
+      </div>
+      <div class="hero-index"><span>05</span><i></i><small>194</small></div>
+    </section>
+
+    <div class="signal-bar" aria-label="戰場情報跑馬燈">
+      <div class="signal-track">
+        <div class="signal-group">
+          <span>TACTICAL ESPIONAGE ACTION</span><b>•</b>
+          <span>STEALTH IS SURVIVAL</span><b>•</b>
+          <span>TACTICAL ESPIONAGE ACTION</span><b>•</b>
+          <span>STEALTH IS SURVIVAL</span><b>•</b>
+        </div>
+        <div class="signal-group" aria-hidden="true">
+          <span>TACTICAL ESPIONAGE ACTION</span><b>•</b>
+          <span>STEALTH IS SURVIVAL</span><b>•</b>
+          <span>TACTICAL ESPIONAGE ACTION</span><b>•</b>
+          <span>STEALTH IS SURVIVAL</span><b>•</b>
+        </div>
+      </div>
+    </div>
+    <section class="lineup" id="lineup" aria-labelledby="lineup-title">
+      <div class="recommend-reason reveal">
+        <p class="eyebrow"><span>WHY NOW</span> 推坑原因</p>
+        <h3>潛入，不只是行動，更是一個人性的選擇，一場考驗。</h3>
+        <p>每一款作品都能進入一段由國家、忠誠、世界秩序與人性交織的故事。</p>
+        <p class="recommend-quote">在世界各地找到你的戰場，你的歸屬。</p>
+      </div>
+      <div class="lineup-heading reveal">
+        <p class="eyebrow"><span>01</span> LINEUP</p>
+        <h2 id="lineup-title">選擇你的任務。</h2>
+      </div>
+      <div class="lineup-grid">
+        <a class="lineup-card lineup-one reveal" href="https://store.steampowered.com/app/3859630/METAL_GEAR_SOLID_MASTER_COLLECTION_Vol2/?curator_clanid=44656967" target="_blank" rel="noopener">
+          <div class="lineup-card-meta"><span>MASTER COLLECTION</span><b>VOL.2</b></div>
+          <div class="lineup-card-copy">
+            <h3>MASTER COLLECTION</h3>
+            <p>探索整段史詩，從後續戰鬥到和平運動家。</p>
+            <span>收錄作品集成入門</span>
+          </div>
+        </a>
+        <a class="lineup-card lineup-two reveal" href="https://store.steampowered.com/app/2417610/METAL_GEAR_SOLID_%CE%94_SNAKE_EATER/?curator_clanid=44656967" target="_blank" rel="noopener">
+          <div class="lineup-card-meta"><span>ORIGIN STORY</span><b>Δ</b></div>
+          <div class="lineup-card-copy">
+            <h3>SNAKE EATER</h3>
+            <p>回到叢林，親眼見證 Big Boss 誕生的第一刻。</p>
+            <span>現代重製，重返1964</span>
+          </div>
+        </a>
+        <a class="lineup-card lineup-three reveal" href="https://store.steampowered.com/sub/886313/" target="_blank" rel="noopener">
+          <div class="lineup-card-meta"><span>MASTER COLLECTION</span><b>VOL.1</b></div>
+          <div class="lineup-card-copy">
+            <h3>MASTER COLLECTION</h3>
+            <p>系列核心作品集成，打開潛入行動的起點與分歧。</p>
+            <span>經典系列一次整理</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="briefing section" id="briefing">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>02</span> 任務簡報</p>
+        <h2>潛入最深處，<br>聽見戰爭的真相。</h2>
+      </div>
+      <div class="briefing-layout">
+        <article class="feature-card reveal">
+          <div class="feature-visual">
+            <span class="card-code">BS / 64</span>
+            <div class="card-reticle" aria-hidden="true"></div>
+          </div>
+          <div class="feature-copy">
+            <p class="kicker">CORE EXPERIENCE</p>
+            <h3>潛行，而不是突擊。</h3>
+            <p>利用陰影、聲音與路線設計，在敵方的視野之外完成任務。被發現並不是單純的失敗，而是戰術壓力下每一秒都要重新選擇的生存考驗。</p>
+          </div>
+        </article>
+
+        <aside class="intel-panel reveal">
+          <div class="panel-top">
+            <span>FIELD INTELLIGENCE</span>
+            <span class="live-label"><i></i> LIVE</span>
+          </div>
+          <dl>
+            <div><dt>類型</dt><dd>戰術潛入行動</dd></div>
+            <div><dt>核心玩法</dt><dd>探索／偵察／潛行</dd></div>
+            <div><dt>難度</dt><dd><span class="level-bars"><i></i><i></i><i></i><i></i><i></i></span></dd></div>
+          </dl>
+          <blockquote>「戰場上的靜默，比槍聲更令人恐懼。」</blockquote>
+        </aside>
+      </div>
+      <div class="codec reveal" data-freq="140.85">
+        <img class="portrait" src="images/snake-call.png" alt="Snake 通訊影像">
+        <div class="codec-message">
+          <p class="typing">Snake，can you hear me？</p>
+          <button class="btn" type="button">回應</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="series section" id="series">
+      <div class="section-heading horizontal reveal">
+        <div>
+          <p class="eyebrow"><span>03</span> 推薦起點</p>
+          <h2>六場必須親身<br>潛入的經典。</h2>
+        </div>
+        <p>從冷戰間諜行動到近代戰爭，六款作品串起潛龍諜影完整的傳奇與悲劇。</p>
+      </div>
+
+      <div class="game-list">
+        <article class="game-row reveal" aria-label="潛龍諜影（1998）">
+          <span class="game-number">001</span>
+          <div class="game-art art-mgs1998" aria-hidden="true"><span>MGS</span></div>
+          <div class="game-info">
+            <p>SHADOW MOSES / 1998</p>
+            <h3>潛龍諜影</h3>
+            <span>Solid Snake 潛入影子摩西島，揭開基因、戰爭與人工情報的第一層陰謀。</span>
+            <div class="game-actions">
+              <a href="https://youtu.be/z7fhvnjo-Hs?si=rUTXS8X0yh3aMrX3" target="_blank" rel="noopener">觀看預告 ↗</a>
+              <a href="https://zh.wikipedia.org/wiki/%E6%BD%9B%E9%BE%8D%E8%AB%9C%E5%BD%B1_(1998%E5%B9%B4%E9%81%8A%E6%88%B2)" target="_blank" rel="noopener">作品介紹</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-row reveal" aria-label="潛龍諜影 2 自由之子">
+          <span class="game-number">002</span>
+          <div class="game-art art-mgs2" aria-hidden="true"><span>MGS II</span></div>
+          <div class="game-info">
+            <p>SONS OF LIBERTY / 2001</p>
+            <h3>自由之子</h3>
+            <span>在人工海上基地與資訊操控之中，探討自由、控制，以及角色身份。</span>
+            <div class="game-actions">
+              <a href="https://youtu.be/cq6L1HV5gz4?si=9cLz3O6HATDSALDp" target="_blank" rel="noopener">觀看預告 ↗</a>
+              <a href="https://zh.wikipedia.org/wiki/%E6%BD%9B%E9%BE%8D%E8%AB%9C%E5%BD%B12_%E8%87%AA%E7%94%B1%E4%B9%8B%E5%AD%90" target="_blank" rel="noopener">作品介紹</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-row reveal" aria-label="潛龍諜影 3 食蛇者">
+          <span class="game-number">003</span>
+          <div class="game-art art-mgs3" aria-hidden="true"><span>MGS III</span></div>
+          <div class="game-info">
+            <p>THE ORIGIN / 1964</p>
+            <h3>食蛇者</h3>
+            <span>Naked Snake 於冷戰叢林執行任務，親身經歷導致軍人生涯與哲學徹底轉變的事件。</span>
+            <div class="game-actions">
+              <a href="https://youtu.be/oOweekX6TW8?si=lCP6himx5CAekypn" target="_blank" rel="noopener">觀看預告 ↗</a>
+              <a href="https://zh.wikipedia.org/wiki/%E6%BD%9B%E9%BE%8D%E8%AB%9C%E5%BD%B13_%E9%A3%9F%E8%9B%87%E8%80%85" target="_blank" rel="noopener">作品介紹</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-row reveal" aria-label="潛龍諜影 4 愛國者之槍">
+          <span class="game-number">004</span>
+          <div class="game-art art-mgs4" aria-hidden="true"><span>MGS IV</span></div>
+          <div class="game-info">
+            <p>WORLD WAR / 2014</p>
+            <h3>愛國者之槍</h3>
+            <span>年老的 Snake 最後一次出擊，終結私人軍隊、AI 控制與 The Patriots 的壟斷危機。</span>
+            <div class="game-actions">
+              <a href="https://youtu.be/ys9y_QBMovY?si=hCgdnN7uPiQg9R05" target="_blank" rel="noopener">觀看預告 ↗</a>
+              <a href="https://zh.wikipedia.org/wiki/%E6%BD%9B%E9%BE%8D%E8%AB%9C%E5%BD%B14_%E6%84%9B%E5%9C%8B%E8%80%85%E4%B9%8B%E6%A7%8D" target="_blank" rel="noopener">作品介紹</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-row reveal" aria-label="潛龍諜影 V 原爆點">
+          <span class="game-number">005</span>
+          <div class="game-art art-ground-zeroes" aria-hidden="true"><span>GZ</span></div>
+          <div class="game-info">
+            <p>TACTICAL OPEN FIELD / 1975</p>
+            <h3>原爆點</h3>
+            <span>潛入海角監獄營救夥伴，短篇故事直接引向幻痛，揭開 Big Boss 悲劇的起點。</span>
+            <div class="game-actions">
+              <a href="https://youtu.be/Y_lsK2idS80?si=FQyntSXItft-2005" target="_blank" rel="noopener">觀看預告 ↗</a>
+              <a href="https://zh.wikipedia.org/wiki/%E6%BD%9B%E9%BE%8D%E8%AB%9C%E5%BD%B1V_%E5%8E%9F%E7%88%86%E9%BB%9E" target="_blank" rel="noopener">作品介紹</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-row reveal" aria-label="潛龍諜影 V 幻痛">
+          <span class="game-number">006</span>
+          <div class="game-art art-mgs5-phantom-pain" aria-hidden="true"><span>MGS V</span></div>
+          <div class="game-info">
+            <p>OPEN WORLD ESPIONAGE / 1984</p>
+            <h3>幻痛</h3>
+            <span>從公路到巨大基地，一座無國界戰場中建立軍隊、選擇任務路線並承擔每次決策。</span>
+            <div class="game-actions">
+              <a href="https://youtu.be/Krc1t4HU8GI?si=64mXAwlnJVtFiw_R" target="_blank" rel="noopener">觀看預告 ↗</a>
+              <a href="https://zh.wikipedia.org/wiki/%E6%BD%9B%E9%BE%8D%E8%AB%9C%E5%BD%B1V_%E5%B9%BB%E7%97%9B" target="_blank" rel="noopener">作品介紹</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="news section" id="news" aria-labelledby="news-title">
+      <div class="topics-heading reveal">
+        <p class="eyebrow"><span>04</span> THE LEGENDARY CREATOR</p>
+        <h2 id="news-title">傳奇的創造者</h2>
+      </div>
+      <article class="creator-feature reveal">
+        <a class="creator-image" href="https://zh.wikipedia.org/zh-tw/%E5%B0%8F%E5%B2%9B%E7%A7%80%E5%A4%AB" target="_blank" rel="noopener" aria-label="前往小島秀夫維基百科">
+          <span>HIDEO KOJIMA / 1963</span>
+        </a>
+        <div class="creator-copy">
+          <time>GAME CREATOR</time>
+          <h3>以想像力突破<br>遊戲的邊界。</h3>
+          <p>從電影般的敘事到戰術潛入的世界觀，小島秀夫持續把玩家帶往熟悉與未知交界的體驗。</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="field-guide section" id="field-guide">
+      <div class="guide-image reveal" aria-label="夜間偵察概念圖">
+        <div class="scope" aria-hidden="true">
+          <span class="scope-line"></span>
+          <span class="scope-dot"></span>
+        </div>
+        <div class="image-caption"><span>CAM 05</span><b>REC ●</b></div>
+      </div>
+      <div class="guide-copy reveal">
+        <p class="eyebrow"><span>04</span> 生存指南</p>
+        <h2>讀懂敵人，<br>才不會成為目標。</h2>
+        <ol>
+          <li><span>01</span><div><strong>觀察視野</strong><p>敵人的錐形視野比地圖上的警戒燈更可靠。</p></div></li>
+          <li><span>02</span><div><strong>控制聲音</strong><p>腳步、開門與槍聲，都會改寫整座基地的反應。</p></div></li>
+          <li><span>03</span><div><strong>善用偽裝</strong><p>環境不是裝飾；它是潛入者最重要的隱身裝備。</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="guestbook section" id="guestbook" aria-labelledby="guestbook-title">
+      <div class="guestbook-heading reveal">
+        <p class="eyebrow"><span>05</span> FIELD MESSAGE</p>
+        <h2 id="guestbook-title">留言板</h2>
+        <p>留下你的潛入心得、入坑階段與最喜歡的作品。</p>
+      </div>
+      <form class="guestbook-form reveal" id="guestbook-form">
+        <div class="form-row">
+          <label for="nickname">暱稱
+            <input id="nickname" name="nickname" type="text" placeholder="例如：Big Boss" required>
+          </label>
+          <label for="email">Email
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </label>
+        </div>
+        <fieldset>
+          <legend>你的入坑程度</legend>
+          <label><input type="radio" name="stage" value="觀望中" checked> 觀望中</label>
+          <label><input type="radio" name="stage" value="已入坑"> 已入坑</label>
+          <label><input type="radio" name="stage" value="老兵"> 老兵</label>
+        </fieldset>
+        <label for="favorite">最愛遊戲
+          <select id="favorite" name="favorite">
+            <option>潛龍諜影</option>
+            <option>潛龍諜影 2：自由之子</option>
+            <option>潛龍諜影 3：食蛇者</option>
+            <option>潛龍諜影 4：愛國者之槍</option>
+            <option>潛龍諜影 V：原爆點</option>
+            <option>潛龍諜影 V：幻痛</option>
+          </select>
+        </label>
+        <label for="message">想說的話
+          <textarea id="message" name="message" rows="6" placeholder="寫下你的入坑心得⋯" required></textarea>
+        </label>
+        <label class="notify-label"><input type="checkbox" name="notify"> 我願意收到下一次的推坑通知</label>
+        <button class="btn" type="submit">送出留言</button>
+      </form>
+      <div class="guestbook-feed reveal" id="guestbook-feed" aria-live="polite"></div>
+    </section>
+
+    <section class="final-call">
+      <div class="final-grid" aria-hidden="true"></div>
+      <p>YOUR MOVE, SOLDIER.</p>
+      <h2>準備潛入了嗎？</h2>
+      <a href="#top" class="action-link light">
+        <span>重返基地</span><b aria-hidden="true">↑</b>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark">MG</span>
+      <span class="brand-copy"><strong>TACTICAL ARCHIVE</strong><small>OPERATION 005</small></span>
+    </a>
+    <p>黃宇銨製作網站。<br>傳奇的作品總會使另一名傳奇得到啟發。</p>
+    <div class="footer-meta"><span>ARCHIVE 2026</span><span>TW / YU-AN</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
